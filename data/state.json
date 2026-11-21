@@ -2516,6 +2516,65 @@
       "ig_media_id": "18119764613605841",
       "permalink": "https://www.instagram.com/p/Df-lIy1AU2K/",
       "published_at": "2026-11-21T06:05+09:00"
+    },
+    {
+      "number": 44,
+      "date": "2026-11-22",
+      "source": "hood",
+      "key": "hood-tokyo-harajuku",
+      "title": "Harajuku",
+      "folder": "044",
+      "slides": 8,
+      "caption": "Harajuku, Tokyo: what it is like and what to do\n\n✓ Browse Takeshita Street for affordable fashion and crepes\n✓ Walk Omotesando's boulevard and its designer buildings\n✓ Walk through the forest to Meiji Jingu shrine\n\nFull guide + links in bio →\n\n#ad Contains affiliate links — we may earn a small commission at no extra cost to you.\n\nPhotos: Korea Tourism Organization (KOGL Type 1)\n\n#travelkorea #traveljapan #koreatraveltips #japantraveltips #asiatravel #wheretostay #hoteltips #budgettravel",
+      "hook": "Harajuku, Tokyo: what it is like and what to do",
+      "bullets": [
+        "Browse Takeshita Street for affordable fashion and crepes",
+        "Walk Omotesando's boulevard and its designer buildings",
+        "Walk through the forest to Meiji Jingu shrine"
+      ],
+      "buttons": [
+        {
+          "label": "Agoda",
+          "url": "https://www.agoda.com/",
+          "class": ""
+        },
+        {
+          "label": "Trip.com",
+          "url": "https://www.trip.com/hotels/?Allianceid=10791404&SID=332513490&trip_sub1=&trip_sub3=D20019365",
+          "class": "teal"
+        }
+      ],
+      "article_blocks": [
+        [
+          "The vibe",
+          "Tokyo's youth-fashion corner: playful sweets, street style and cheap finds, with the polished, leafy Omotesando boulevard next door."
+        ],
+        [
+          "Do this",
+          [
+            "Browse Takeshita Street for affordable fashion and crepes",
+            "Walk Omotesando's boulevard and its designer buildings",
+            "Walk through the forest to Meiji Jingu shrine"
+          ]
+        ],
+        [
+          "Getting there",
+          "Harajuku Station (JR Yamanote Line) for Takeshita Street; Meiji-jingumae Station (Chiyoda Line) for Omotesando"
+        ],
+        [
+          "Good to know",
+          "Everything is walkable, so go on foot between the two areas. The shrine gets very crowded at New Year."
+        ],
+        [
+          "Photo",
+          "Photos: Korea Tourism Organization (KOGL Type 1) — https://www.data.go.kr/data/15101914/openapi.do"
+        ]
+      ],
+      "sources": [
+        "https://www.japan.travel/en/destinations/kanto/tokyo/harajuku-and-omotesando/",
+        "https://www.gotokyo.org/en/story/walks-and-tours/harajuku/index.html"
+      ],
+      "status": "prepared"
     }
   ]
 }

@@ -397,5 +397,51 @@
       "ai_checked": true,
       "category": "interior"
     }
+  ],
+  "tokyo-harajuku": [
+    {
+      "key": "tokyo-harajuku",
+      "file": "gallery-tokyo-harajuku-1.jpg",
+      "credit": "Photo: Syced / Wikimedia Commons (CC0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_station_site,_in_Harajuku_10.jpg",
+      "license": "cc0",
+      "title": "Imperial station site, in Harajuku 10",
+      "content_id": "commons-146023177",
+      "ai_checked": true,
+      "category": "landmark or building exterior"
+    },
+    {
+      "key": "tokyo-harajuku",
+      "file": "gallery-tokyo-harajuku-2.jpg",
+      "credit": "Photo: Rudy Herman / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Cafe_Crepe_Angels_Heart,_Takeshita_Street,_Harajuku,_Tokyo_-_food_samples_(2009-12-14_13.44.24_by_Rudy_Herman).jpg",
+      "license": "cc-by",
+      "title": "Cafe Crepe Angels Heart, Takeshita Street, Harajuku, Tokyo - food samples (2009-12-14 13.44.24 by Rudy Herman)",
+      "content_id": "commons-127617873",
+      "ai_checked": true,
+      "category": "street food"
+    },
+    {
+      "key": "tokyo-harajuku",
+      "file": "gallery-tokyo-harajuku-3.jpg",
+      "credit": "Photo: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Aape_store_@_Harajuku_at_night_(9515753063).jpg",
+      "license": "cc-by",
+      "title": "Aape store @ Harajuku at night (9515753063)",
+      "content_id": "commons-149679727",
+      "ai_checked": true,
+      "category": "shopping/storefronts"
+    },
+    {
+      "key": "tokyo-harajuku",
+      "file": "gallery-tokyo-harajuku-4.jpg",
+      "credit": "Photo: Guilhem Vellut / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Cheerio_Corporation_LIFEGUARD_drink_AD_car_in_Tokyo.jpg",
+      "license": "cc-by",
+      "title": "Cheerio Corporation LIFEGUARD drink AD car in Tokyo",
+      "content_id": "commons-32106825",
+      "ai_checked": true,
+      "category": "street scene"
+    }
   ]
 }
