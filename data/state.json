@@ -3357,6 +3357,51 @@
       "ig_media_id": "17938855620144393",
       "permalink": "https://www.instagram.com/p/DgtPsPiFpAo/",
       "published_at": "2026-12-09T09:02+09:00"
+    },
+    {
+      "number": 59,
+      "date": "2026-12-10",
+      "source": "area",
+      "key": "area-seoul-myeongdong-hongdae-seongsu",
+      "title": "Myeongdong vs. Hongdae vs. Seongsu",
+      "folder": "059",
+      "slides": 3,
+      "caption": "Myeongdong vs. Hongdae vs. Seongsu\n\n✓ Myeongdong: Shopping and easy airport transit; touristy and busy at night\n✓ Hongdae: Nightlife and street performers; loud, especially on weekends\n✓ Seongsu: Cafes and design studios in old warehouses; quieter, best for a slower trip\n\nFull guide + links in bio →\n\n#travelkorea #traveljapan #koreatraveltips #japantraveltips #asiatravel",
+      "hook": "Myeongdong vs. Hongdae vs. Seongsu",
+      "bullets": [
+        "Myeongdong: Shopping and easy airport transit; touristy and busy at night",
+        "Hongdae: Nightlife and street performers; loud, especially on weekends",
+        "Seongsu: Cafes and design studios in old warehouses; quieter, best for a slower trip"
+      ],
+      "buttons": [],
+      "article_blocks": [
+        [
+          "Neighborhoods",
+          [
+            "Myeongdong: Shopping and easy airport transit; touristy and busy at night",
+            "Hongdae: Nightlife and street performers; loud, especially on weekends",
+            "Seongsu: Cafes and design studios in old warehouses; quieter, best for a slower trip"
+          ]
+        ]
+      ],
+      "sources": [
+        "https://english.visitkorea.or.kr/",
+        "https://www.seoul.go.kr/"
+      ],
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/059.mp4",
+        "cover": "reels/059.jpg",
+        "seconds": 13.2,
+        "track": "night-train",
+        "status": "published",
+        "media_id": "18118108580145695",
+        "permalink": "https://www.instagram.com/reel/DgwQL7Nxs2W/"
+      },
+      "ig_media_id": "18119668568033691",
+      "permalink": "https://www.instagram.com/p/DgwQSR3jA3T/",
+      "published_at": "2026-12-10T13:05+09:00"
     }
   ]
 }
