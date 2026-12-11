@@ -500,5 +500,73 @@
       "ai_checked": true,
       "category": "landmark or building exterior"
     }
+  ],
+  "seoul-hongdae": [
+    {
+      "key": "seoul-hongdae",
+      "file": "gallery-seoul-hongdae-1.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "홍대거리",
+      "content_id": "1247031",
+      "ai_checked": true,
+      "category": "shopping/storefronts"
+    },
+    {
+      "key": "seoul-hongdae",
+      "file": "gallery-seoul-hongdae-2.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "길거리 음식",
+      "content_id": "1795450",
+      "ai_checked": true,
+      "category": "street food"
+    },
+    {
+      "key": "seoul-hongdae",
+      "file": "gallery-seoul-hongdae-3.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "젠장버거",
+      "content_id": "1795490",
+      "ai_checked": true,
+      "category": "street scene"
+    },
+    {
+      "key": "seoul-hongdae",
+      "file": "gallery-seoul-hongdae-4.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "홍대거리",
+      "content_id": "1857113",
+      "ai_checked": true,
+      "category": "landmark or building exterior"
+    },
+    {
+      "key": "seoul-hongdae",
+      "file": "gallery-seoul-hongdae-5.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "치킨맥주",
+      "content_id": "1927258",
+      "ai_checked": true,
+      "category": "restaurant/cafe"
+    },
+    {
+      "key": "seoul-hongdae",
+      "file": "gallery-seoul-hongdae-6.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "홍대거리",
+      "content_id": "1982129",
+      "ai_checked": true,
+      "category": "park/nature/skyline"
+    }
   ]
 }

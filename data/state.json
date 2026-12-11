@@ -3402,6 +3402,68 @@
       "ig_media_id": "18119668568033691",
       "permalink": "https://www.instagram.com/p/DgwQSR3jA3T/",
       "published_at": "2026-12-10T13:05+09:00"
+    },
+    {
+      "number": 60,
+      "date": "2026-12-11",
+      "source": "hood",
+      "key": "hood-seoul-hongdae",
+      "title": "Hongdae",
+      "folder": "060",
+      "slides": 10,
+      "caption": "Hongdae, Seoul: what it is like and what to do\n\n✓ Watch the buskers and dance crews on the main streets\n✓ Wander the themed streets: art-studio lane, Picasso's Street, Club Street\n✓ Browse indie boutiques and board-game cafes\n\nFull guide + links in bio →\n\n#ad Contains affiliate links — we may earn a small commission at no extra cost to you.\n\nPhotos: Korea Tourism Organization (KOGL Type 1)\n\n#travelkorea #traveljapan #koreatraveltips #japantraveltips #asiatravel #wheretostay #hoteltips #budgettravel",
+      "hook": "Hongdae, Seoul: what it is like and what to do",
+      "bullets": [
+        "Watch the buskers and dance crews on the main streets",
+        "Wander the themed streets: art-studio lane, Picasso's Street, Club Street",
+        "Browse indie boutiques and board-game cafes"
+      ],
+      "buttons": [
+        {
+          "label": "Agoda",
+          "url": "https://www.agoda.com/",
+          "class": ""
+        },
+        {
+          "label": "Trip.com",
+          "url": "https://www.trip.com/hotels/?Allianceid=10791404&SID=332513490&trip_sub1=&trip_sub3=D20019365",
+          "class": "teal"
+        }
+      ],
+      "article_blocks": [
+        [
+          "The vibe",
+          "Seoul's youth-culture hub around Hongik University: street performers, indie boutiques and late-night bars. Fun and loud, most of all on weekends."
+        ],
+        [
+          "Do this",
+          [
+            "Watch the buskers and dance crews on the main streets",
+            "Wander the themed streets: art-studio lane, Picasso's Street, Club Street",
+            "Browse indie boutiques and board-game cafes"
+          ]
+        ],
+        [
+          "Getting there",
+          "Hongik University Station (Line 2)"
+        ],
+        [
+          "Good to know",
+          "Plan to explore on foot and leave time to wander. Friday and Saturday nights are the loudest."
+        ],
+        [
+          "Photo",
+          "Photos: Korea Tourism Organization (KOGL Type 1) — https://www.data.go.kr/data/15101914/openapi.do"
+        ]
+      ],
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=86853",
+        "https://www.seoultourism.org/seoul-neighborhoods-guide/"
+      ],
+      "status": "published",
+      "ig_media_id": "18102662339425061",
+      "permalink": "https://www.instagram.com/p/DgzGNtVFWqQ/",
+      "published_at": "2026-12-11T15:35+09:00"
     }
   ]
 }
