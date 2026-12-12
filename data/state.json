@@ -3464,6 +3464,67 @@
       "ig_media_id": "18102662339425061",
       "permalink": "https://www.instagram.com/p/DgzGNtVFWqQ/",
       "published_at": "2026-12-11T15:35+09:00"
+    },
+    {
+      "number": 61,
+      "date": "2026-12-12",
+      "source": "route",
+      "key": "route-busan-fukuoka-ferry",
+      "title": "Busan ↔ Fukuoka: the 3-hour ferry",
+      "folder": "061",
+      "slides": 4,
+      "caption": "Busan ↔ Fukuoka: the 3-hour ferry\n\n✓ Busan — 2 nights (Haeundae or Nampo-dong)\n✓ Ferry crossing — same-day, ~3–3.5 hours\n✓ Fukuoka — 2 nights (Hakata or Tenjin)\n\nFull guide + links in bio →\n\n#ad Contains affiliate links — we may earn a small commission at no extra cost to you.\n\n#travelkorea #traveljapan #koreatraveltips #japantraveltips #asiatravel #travelitinerary #koreajapan",
+      "hook": "Busan ↔ Fukuoka: the 3-hour ferry",
+      "bullets": [
+        "Busan — 2 nights (Haeundae or Nampo-dong)",
+        "Ferry crossing — same-day, ~3–3.5 hours",
+        "Fukuoka — 2 nights (Hakata or Tenjin)"
+      ],
+      "buttons": [
+        {
+          "label": "Klook",
+          "url": "https://www.klook.com/",
+          "class": "teal"
+        },
+        {
+          "label": "Agoda",
+          "url": "https://www.agoda.com/",
+          "class": ""
+        }
+      ],
+      "article_blocks": [
+        [
+          "The route",
+          "5 days"
+        ],
+        [
+          "Stop by stop",
+          [
+            "Busan — 2 nights (Haeundae or Nampo-dong)",
+            "Ferry crossing — same-day, ~3–3.5 hours",
+            "Fukuoka — 2 nights (Hakata or Tenjin)",
+            "Optional day trip — Yanagawa or Dazaifu from Fukuoka"
+          ]
+        ]
+      ],
+      "sources": [
+        "https://www.kobee.co.kr/",
+        "https://www.jrbeetle.com/"
+      ],
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/061.mp4",
+        "cover": "reels/061.jpg",
+        "seconds": 16.95,
+        "track": "ferry-crossing",
+        "status": "published",
+        "media_id": "18033673859871332",
+        "permalink": "https://www.instagram.com/reel/Dg1qe4zBwZU/"
+      },
+      "ig_media_id": "18121892968818107",
+      "permalink": "https://www.instagram.com/p/Dg1ql29lo8L/",
+      "published_at": "2026-12-12T15:31+09:00"
     }
   ]
 }
