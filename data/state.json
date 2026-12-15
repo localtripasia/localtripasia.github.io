@@ -3598,7 +3598,7 @@
     },
     {
       "number": 63,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "words",
       "key": "words-restaurant-korean",
       "title": "At a restaurant (Korean)",
@@ -3623,8 +3623,20 @@
         ]
       ],
       "sources": [],
-      "status": "failed",
-      "error": "Instagram API에 연결하지 못했어요: HTTP 500"
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/063.mp4",
+        "cover": "reels/063.jpg",
+        "seconds": 13.2,
+        "track": "night-train",
+        "status": "published",
+        "media_id": "17948119908091669",
+        "permalink": "https://www.instagram.com/reel/Dg92GiOt_9h/"
+      },
+      "ig_media_id": "18108559490553658",
+      "permalink": "https://www.instagram.com/p/Dg92M05lSf6/",
+      "published_at": "2026-12-15T19:46+09:00"
     }
   ]
 }
