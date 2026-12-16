@@ -3697,6 +3697,55 @@
       "ig_media_id": "18123916562058724",
       "permalink": "https://www.instagram.com/p/Dg_9nv6G8ku/",
       "published_at": "2026-12-16T15:30+09:00"
+    },
+    {
+      "number": 65,
+      "date": "2026-12-17",
+      "source": "transport",
+      "key": "transport-jr-pass",
+      "title": "The JR Pass: still worth it?",
+      "folder": "065",
+      "slides": 4,
+      "caption": "The JR Pass: still worth it?\n\n✓ Japan Rail raised the price in Oct 2023, so it now mostly pays off for long point-to-point trips (e.g. Tokyo–Osaka–Hiros\n\nFull guide + links in bio →\n\n#ad Contains affiliate links — we may earn a small commission at no extra cost to you.\n\n#travelkorea #traveljapan #koreatraveltips #japantraveltips #asiatravel",
+      "hook": "The JR Pass: still worth it?",
+      "bullets": [
+        "Japan Rail raised the price in Oct 2023, so it now mostly pays off for long point-to-point trips (e.g. Tokyo–Osaka–Hiros"
+      ],
+      "buttons": [
+        {
+          "label": "Klook",
+          "url": "https://www.klook.com/",
+          "class": "teal"
+        }
+      ],
+      "article_blocks": [
+        [
+          "What it covers",
+          "Unlimited rides on JR trains nationwide (excluding the fastest Nozomi/Mizuho Shinkansen), for 7/14/21 days."
+        ],
+        [
+          "Worth it?",
+          "Japan Rail raised the price in Oct 2023, so it now mostly pays off for long point-to-point trips (e.g. Tokyo–Osaka–Hiroshima round trip). For a single-region trip, a regional JR pass or individual tickets are usually cheaper — check the fare calculator before buying."
+        ]
+      ],
+      "sources": [
+        "https://www.japanrailpass.net/",
+        "https://www.jreast.co.jp/e/"
+      ],
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/065.mp4",
+        "cover": "reels/065.jpg",
+        "seconds": 16.95,
+        "track": "ferry-crossing",
+        "status": "published",
+        "media_id": "18143060731733049",
+        "permalink": "https://www.instagram.com/reel/DhBl4-kI-NY/"
+      },
+      "ig_media_id": "18123305618050754",
+      "permalink": "https://www.instagram.com/p/DhBl_aAD_Xz/",
+      "published_at": "2026-12-17T06:42+09:00"
     }
   ]
 }
