@@ -4063,6 +4063,65 @@
       "ig_media_id": "18115563008243140",
       "permalink": "https://www.instagram.com/p/DhOdy0IGfNp/",
       "published_at": "2026-12-22T06:40+09:00"
+    },
+    {
+      "number": 71,
+      "date": "2026-12-23",
+      "source": "hood",
+      "key": "hood-seoul-ikseon-dong",
+      "title": "Ikseon-dong",
+      "folder": "071",
+      "slides": 8,
+      "caption": "Ikseon-dong, Seoul: what it is like and what to do\n\n✓ Wander the grid of small alleys on foot\n✓ Have a drink at the rooftop cafe in Nagwonjang, a former inn\n✓ Try evening street food at the pojangmacha tents\n\nFull guide + links in bio →\n\n#ad Contains affiliate links — we may earn a small commission at no extra cost to you.\n\nPhotos: Korea Tourism Organization (KOGL Type 1)\n\n#travelkorea #traveljapan #koreatraveltips #japantraveltips #asiatravel #wheretostay #hoteltips #budgettravel",
+      "hook": "Ikseon-dong, Seoul: what it is like and what to do",
+      "bullets": [
+        "Wander the grid of small alleys on foot",
+        "Have a drink at the rooftop cafe in Nagwonjang, a former inn",
+        "Try evening street food at the pojangmacha tents"
+      ],
+      "buttons": [
+        {
+          "label": "Agoda",
+          "url": "https://www.agoda.com/",
+          "class": ""
+        },
+        {
+          "label": "Trip.com",
+          "url": "https://www.trip.com/hotels/?Allianceid=10791404&SID=332513490&trip_sub1=&trip_sub3=D20019365",
+          "class": "teal"
+        }
+      ],
+      "article_blocks": [
+        [
+          "The vibe",
+          "A hanok village of narrow alleys from the early 1900s, now filled with cafes, boutiques and wine bars in restored traditional houses."
+        ],
+        [
+          "Do this",
+          [
+            "Wander the grid of small alleys on foot",
+            "Have a drink at the rooftop cafe in Nagwonjang, a former inn",
+            "Try evening street food at the pojangmacha tents"
+          ]
+        ],
+        [
+          "Getting there",
+          "Jongno 3(sam)-ga Station (Lines 1, 3 and 5), Exit 3 or 6"
+        ],
+        [
+          "Good to know",
+          "Weekdays are calmer. Autumn (September to October) is the official guide's pick for weather."
+        ],
+        [
+          "Photo",
+          "Photos: Korea Tourism Organization (KOGL Type 1) — https://www.data.go.kr/data/15101914/openapi.do"
+        ]
+      ],
+      "sources": [
+        "https://english.visitseoul.net/editorspicks/Ikseon-dong-Where-Tradition-Meets-Trend-in-the-Heart-of-Seoul/ENNmc5wkd",
+        "https://www.seoultourism.org/seoul-neighborhoods-guide/"
+      ],
+      "status": "prepared"
     }
   ]
 }
