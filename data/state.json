@@ -4189,7 +4189,7 @@
     },
     {
       "number": 73,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "source": "hood",
       "key": "hood-seoul-jamsil",
       "title": "Jamsil",
@@ -4244,15 +4244,10 @@
         "https://english.visitseoul.net/walking-tour/JamsilTour/ENN91jofy",
         "https://www.seoultourism.org/seoul-neighborhoods-guide/"
       ],
-      "status": "prepared",
-      "reel": {
-        "mode": "auto",
-        "video": "reels/073.mp4",
-        "cover": "reels/073.jpg",
-        "seconds": 26.15,
-        "track": "ferry-crossing",
-        "status": "prepared"
-      }
+      "status": "published",
+      "ig_media_id": "18116534651624655",
+      "permalink": "https://www.instagram.com/p/Dha8rrOowvz/",
+      "published_at": "2026-12-27T03:01+09:00"
     }
   ]
 }
