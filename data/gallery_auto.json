@@ -568,5 +568,73 @@
       "ai_checked": true,
       "category": "park/nature/skyline"
     }
+  ],
+  "seoul-yeonnam": [
+    {
+      "key": "seoul-yeonnam",
+      "file": "gallery-seoul-yeonnam-1.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "연남동 경의선숲길",
+      "content_id": "2553211",
+      "ai_checked": true,
+      "category": "park/nature/skyline"
+    },
+    {
+      "key": "seoul-yeonnam",
+      "file": "gallery-seoul-yeonnam-2.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "연남동 경의선숲길",
+      "content_id": "2553213",
+      "ai_checked": false,
+      "category": ""
+    },
+    {
+      "key": "seoul-yeonnam",
+      "file": "gallery-seoul-yeonnam-3.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "연남동 경의선숲길",
+      "content_id": "2553217",
+      "ai_checked": true,
+      "category": "shopping/storefronts"
+    },
+    {
+      "key": "seoul-yeonnam",
+      "file": "gallery-seoul-yeonnam-4.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "연남동 경의선숲길",
+      "content_id": "2553222",
+      "ai_checked": true,
+      "category": "street scene"
+    },
+    {
+      "key": "seoul-yeonnam",
+      "file": "gallery-seoul-yeonnam-5.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "연남동 경의선숲길",
+      "content_id": "2553224",
+      "ai_checked": true,
+      "category": "landmark or building exterior"
+    },
+    {
+      "key": "seoul-yeonnam",
+      "file": "gallery-seoul-yeonnam-6.jpg",
+      "credit": "Photo: Korea Tourism Organization (KOGL Type 1)",
+      "source": "https://www.data.go.kr/data/15101914/openapi.do",
+      "license": "kogl-1",
+      "title": "연남동 경의선숲길",
+      "content_id": "2553228",
+      "ai_checked": false,
+      "category": ""
+    }
   ]
 }
